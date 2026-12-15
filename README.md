@@ -1,5 +1,4 @@
-@'
-# Sanskriti: Offline Translator
+﻿# Sanskriti: Offline Translator
 
 Translates Nepali, Sinhala and Hindi into English on your own computer.
 Internet is needed only for setup.
@@ -33,4 +32,3 @@ Then open http://127.0.0.1:5000
 ## Credits
 Idea inspired by an offline translation project from Smart India Hackathon 2025.
 Model: facebook/nllb-200-distilled-600M (CC-BY-NC 4.0, non-commercial use only).
-'@ | Set-Content README.md -Encoding utf8
