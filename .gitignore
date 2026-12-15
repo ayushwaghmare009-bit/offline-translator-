@@ -1,0 +1,5 @@
+venv/
+model/
+hf_cache/
+tmp/
+__pycache__/
