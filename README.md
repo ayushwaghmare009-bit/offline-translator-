@@ -1,5 +1,5 @@
 @'
-# Offline Translator
+# Sanskriti: Offline Translator
 
 Translates Nepali, Sinhala and Hindi into English on your own computer.
 Internet is needed only for setup.
@@ -9,6 +9,10 @@ Internet is needed only for setup.
 - Keeps line breaks
 - Copy or save the translation as a text file
 - Light and dark mode
+
+## Workflow
+
+![Workflow](workflow.png)
 
 ## Tech stack
 Python, Flask, PyTorch, Hugging Face Transformers, NLLB-200, HTML, CSS, JavaScript
